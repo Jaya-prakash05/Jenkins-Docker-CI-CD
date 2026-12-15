@@ -4,7 +4,7 @@ pipeline {
 
     environment {
         IMAGE_NAME = 'jayaprakash5/myapp'
-    }
+    } 
 
     stages {
 
